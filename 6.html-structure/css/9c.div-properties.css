@@ -1,0 +1,56 @@
+.box1, .box2 {
+    margin: 10px;
+    width: 200px;
+    height: 300px;
+    background-color: white;
+    border: none;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.35);
+}
+
+.box2 {
+    display: inline-block;
+    margin-right: 25px;
+    margin-left: 0;
+}
+
+.bigBox {
+    margin: 30px;
+    margin-top: 100px;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-position: top;
+}
+
+.name {
+    font-family: Arial;
+    font-weight: bold;
+    margin-left: 8px;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.stats {
+    font-family: Arial;
+    color: grey;
+    font-size: 12px;
+    margin-top: 3px;
+    margin-left: 8px;
+}
+
+button {
+    background-color: rgb(47, 128, 215);
+    color: white;
+    font-family: Arial;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    margin-left: 8px;
+    margin-top: 10px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 18px;
+    padding-right: 18px;
+}

@@ -1,0 +1,48 @@
+p {
+    font-family: Roboto, Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    margin-bottom: 40px;
+}
+
+.search {
+    margin-bottom: 20px;
+}
+
+.thumbnail {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+
+.title {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 14px;
+}
+
+.author, .stats {
+    color: grey;
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+.profile-pic {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-left: 0;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 25px;
+}
